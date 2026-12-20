@@ -49,6 +49,22 @@ The analysis was carried out in the following stages:
 5. **Spatial visualisation:** Created hexbin maps to explore the geographical distribution of recorded incidents, taking anonymised coordinates into account.
 6. **Outcome analysis:** Compared recorded case outcomes across different crime types and locations.
 
+
+## Project Visualisations
+
+### 1. Crime Distribution by Offence Type
+![Crime Distribution](crime_distribution.png)
+
+### 2. Crime Composition Across Boroughs
+![Crime by Borough](crime_by_borough.png)
+
+### 3. Crime Concentration Across Neighbourhoods
+![Lorenz Curve](lorenz_curve.png)
+
+### 4. Geographical Distribution of Recorded Incidents
+![Hexbin Map](crime_hexbin_map.png)
+
+
 ## Key Findings
 
 - Violence and sexual offences made up approximately 40.9% of the recorded incidents.
